@@ -1,35 +1,29 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title="Sophia Hernandez - Portfolio">
     <section>
         <h2>Welcome to My Portfolio</h2>
         <p>
-            I enjoy creating <strong>software</strong> and <strong>hardware</strong> projects 
-            that have real-world application. Feel free to check out a few of the cool things I've been
-            working on!
+            I'm a software and hardware engineer. Recruiters and collaborators can browse my
+            <a href={`${base}/projects/`}>projects</a>, learn <a href={`${base}/about/`}>more about me</a>,
+            or <a href={`${base}/contact/`}>get in touch</a>.
         </p>
     </section>
     <section>
         <h2>Featured Projects</h2>
         <article>
             <h3>Line Following Robot</h3>
-                <picture>
-                    <source srcset="/images/line-robot.png" type="image/png">
-                    <img src="/images/line-robot.png" alt="Line Following Robot with materials highlighted: Light shield,
-                    photoresistors, potentiometers, motors, ESP32, wheel, motor shield, battery, and chassis.">
-                </picture>
+            <img src={`${base}/images/line-robot.png`} alt="Line Following Robot with materials highlighted: Light shield, photoresistors, potentiometers, motors, ESP32, wheel, motor shield, battery, and chassis.">
             <p>Using photoresistors and potentiometers I made a fully autonomous line-following robot.</p>
-            <a href="/projects/line-following-robot/">Learn more</a>
+            <a href={`${base}/projects/line-following-robot/`}>Learn more</a>
         </article>
         <article>
             <h3>Anonymous Tips Page</h3>
-                <picture>
-                    <source srcset="/images/anon-tips.png" type="image/png">
-                    <img src="/images/anon-tips.png" alt="Anonymous Tips Page Title Card with two investigator birds in the background.">
-                </picture>
+            <img src={`${base}/images/anon-tips.png`} alt="Anonymous Tips Page Title Card with two investigator birds in the background.">
             <p>This is UCSD Guardian's Anonymous Tips Page that allows students to submit tips through multiple modes of encryption.</p>
-            <a href="/projects/anonymous-tips-page/">Learn more</a>
+            <a href={`${base}/projects/anonymous-tips-page/`}>Learn more</a>
         </article>
     </section>
 </BaseLayout>

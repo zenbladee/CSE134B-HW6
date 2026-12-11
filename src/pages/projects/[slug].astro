@@ -9,12 +9,13 @@ export function getStaticPaths() {
   }));
 }
 const { project } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title={`${project.title} | Sophia Hernandez`}>
-  <p><a href="/projects/">&larr; Back to all projects</a></p>
+  <p><a href={`${base}/projects/`}>&larr; Back to all projects</a></p>
   <h2>{project.title}</h2>
   <p>{project.category}</p>
-  <img src={project.image} alt={project.alt} />
+  <img src={`${base}${project.image}`} alt={project.alt} />
   {project.body.map((para) => <p>{para}</p>)}
 
   {project.materials && (
@@ -29,7 +30,7 @@ const { project } = Astro.props;
   {project.schematicImage && (
     <>
       <h3>Schematic</h3>
-      <img src={project.schematicImage} alt={project.schematicAlt} />
+      <img src={`${base}${project.schematicImage}`} alt={project.schematicAlt} />
       <p>{project.schematicCaption}</p>
     </>
   )}
@@ -52,7 +53,7 @@ const { project } = Astro.props;
       <noscript>
         <p>Live activity needs JavaScript. <a href={`https://github.com/${project.repo}/commits`}>View the commits on GitHub</a>.</p>
       </noscript>
-      <script is:inline src="/repo-activity.js" defer></script>
+      <script is:inline src={`${base}/repo-activity.js`} defer></script>
     </section>
   )}
 

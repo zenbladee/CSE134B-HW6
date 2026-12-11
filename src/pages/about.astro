@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 --- 
 
 <BaseLayout title="About | Sophia Hernandez">
@@ -7,7 +9,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
     <section>
         <h3>Biography</h3>
-        <img src="/images/portrait-sophia.png" alt="Sophia smiling and wearing a red shirt.">
+        <img src={`${base}/images/portrait-sophia.png`} alt="Sophia smiling and wearing a red shirt.">
         <p>
             Hi! My name is Sophia Hernandez. I am a software and hardware engineer with a passion for bioinformatics and robotics.
             I have experience in developing web applications, embedded systems, and robotics. My free time is reserved for research where

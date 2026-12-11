@@ -1,13 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import projects from '../../data/projects.json';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <BaseLayout title="Projects | Sophia Hernandez">
   <h2>Projects</h2>
   <p>Hardware, software and research projects. Select one for details.</p>
   {projects.map((p) => (
     <article>
-      <h3><a href={`/projects/${p.slug}/`}>{p.title}</a></h3>
+      <h3><a href={`${base}/projects/${p.slug}/`}>{p.title}</a></h3>
       <p>{p.category}</p>
       <p>{p.summary}</p>
     </article>

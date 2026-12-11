@@ -1,4 +1,7 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
 <footer>
     <p>&copy; 2026 Sophia Hernandez</p>
-    <p><a href="/contact/">Contact Me</a></p>
+    <p><a href={`${base}/contact/`}>Contact Me</a></p>
 </footer>

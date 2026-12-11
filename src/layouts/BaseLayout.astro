@@ -1,35 +1,33 @@
 ---
 import Footer from '../components/Footer.astro';
 const { title = 'Sophia Hernandez - Portfolio' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
-
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <title>{title}</title>
-        <link rel="stylesheet" href="/styles.css">
-        <script is:inline src="/theme.js" defer></script>
-    </head>
-
-    <body>
-        <header>
-            <nav>
-                <ul>
-                    <li><h1>SOPHIA HERNANDEZ</h1></li>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/about/">About</a></li>
-                    <li><a href="/projects/">Projects</a></li>
-                    <li><a href="/contact/">Contact</a></li>
-                    <li><button type="button" id="theme-toggle" hidden></button></li>                
-                </ul>
-            </nav>
-        </header>
-        <main>
-            <slot />
-        </main>
-        <Footer />
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{title}</title>
+    <link rel="stylesheet" href={`${base}/styles.css`}>
+    <script is:inline src={`${base}/theme.js`} defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><h1>SOPHIA HERNANDEZ</h1></li>
+                <li><a href={`${base}/`}>Home</a></li>
+                <li><a href={`${base}/about/`}>About</a></li>
+                <li><a href={`${base}/projects/`}>Projects</a></li>
+                <li><a href={`${base}/contact/`}>Contact</a></li>
+                <li><button type="button" id="theme-toggle" hidden></button></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <slot />
+    </main>
+    <Footer />
+</body>
 </html>
