@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "line-following-robot",
+    "title": "Line-Following Robot",
+    "category": "Hardware",
+    "summary": "An autonomous robot that uses photoresistors and potentiometers to follow a line across light and dark surfaces.",
+    "image": "/images/line-robot.png",
+    "alt": "Line Following Robot with materials highlighted: Light shield, photoresistors, potentiometers, motors, ESP32, wheel, motor shield, battery, and chassis.",
+    "body": [
+      "A line-following robot that relies on photoresistors and potentiometers to navigate light and dark surfaces."
+    ],
+    "materials": [
+      "Motor Shield",
+      "7 Photoresistors",
+      "4 Potentiometers",
+      "7 White LEDs",
+      "ESP32",
+      "9V Battery",
+      "Motors",
+      "Wheels",
+      "3D printed chassis",
+      "Wires"
+    ]
+  },
+  {
+    "slug": "speaker",
+    "title": "Speaker",
+    "category": "Hardware",
+    "summary": "A working speaker circuit that plays audio from any device with a headphone jack.",
+    "image": "/images/speaker.png",
+    "alt": "Photograph of speaker circuit with headphone jack and speaker circuit. Background is a desk and a notebook.",
+    "body": [
+      "A working speaker that is compatible with devices that have a headphone jack."
+    ],
+    "materials": [
+      "Headphone jack",
+      "Button",
+      "Capacitors",
+      "Resistors",
+      "Speaker",
+      "Wires",
+      "Diode",
+      "Battery",
+      "Potentiometer"
+    ],
+    "schematicImage": "/images/speaker-schematic.png",
+    "schematicAlt": "Speaker schematic with all variables labeled and listed. Circuit consists of a highpass and lowpass filter.",
+    "schematicCaption": "The schematic uses lowpass and highpass filters to build an amplifier."
+  },
+  {
+    "slug": "anonymous-tips-page",
+    "title": "Anonymous Tips Page",
+    "category": "Software",
+    "summary": "A page where the UCSD community can submit tips anonymously, with several levels of encryption.",
+    "image": "/images/anon-tips.png",
+    "alt": "Anonymous Tips Page Title Card with two investigator birds in the background.",
+    "body": [
+      "A simple web page for the UCSD community to submit their tips anonymously. There are multiple options for students and staff to submit tips, including a Google form as the least encrypted option, an email with a public key for the most encrypted option, and additional instructions for those who would like to submit tips in person or directly to certain staff members. This page relies on SNO."
+    ],
+    "link": "https://ucsdguardian.org/news-tips/",
+    "linkText": "View Website"
+  },
+  {
+    "slug": "split-lamp-primer-tool",
+    "title": "Split-LAMP Primer Design Tool",
+    "category": "Software",
+    "summary": "A web tool that automates the design of Split-LAMP primers for bioinformatics applications.",
+    "image": "/images/split-lamp-tool.png",
+    "alt": "Screenshot of the Split-LAMP Primer Design Tool input fields as well as a user guide which is located at the top.",
+    "body": [
+      "A web tool that automates the design of Split-LAMP primers for bioinformatics applications. The tool is built using Python with Flask for the back-end and HTML, CSS, and JavaScript for the front-end. It utilizes bioinformatics libraries to analyze sequences and generate optimal primers."
+    ],
+    "link": "https://vsantiago-ucsd.github.io/ESRP_Split-LAMP_Primer_Design_Tool/",
+    "linkText": "View Website"
+  }
+]
