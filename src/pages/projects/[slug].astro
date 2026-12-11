@@ -34,6 +34,28 @@ const { project } = Astro.props;
     </>
   )}
 
+  {project.repo && (
+    <section aria-labelledby="activity-heading">
+      <h3 id="activity-heading">Recent development activity</h3>
+      <p>Check out my progress!</p>
+      <p id="activity-controls" hidden>
+        <label for="commit-count">Commits to show</label>
+        <select id="commit-count">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+      </p>
+      <repo-activity repo={project.repo} count="3"></repo-activity>
+      <noscript>
+        <p>Live activity needs JavaScript. <a href={`https://github.com/${project.repo}/commits`}>View the commits on GitHub</a>.</p>
+      </noscript>
+      <script is:inline src="/repo-activity.js" defer></script>
+    </section>
+  )}
+
   {project.link && (
     <p><a href={project.link} target="_blank" rel="noopener noreferrer">{project.linkText}</a></p>
   )}

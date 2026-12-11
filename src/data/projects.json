@@ -71,6 +71,7 @@
       "A web tool that automates the design of Split-LAMP primers for bioinformatics applications. The tool is built using Python with Flask for the back-end and HTML, CSS, and JavaScript for the front-end. It utilizes bioinformatics libraries to analyze sequences and generate optimal primers."
     ],
     "link": "https://vsantiago-ucsd.github.io/ESRP_Split-LAMP_Primer_Design_Tool/",
-    "linkText": "View Website"
+    "linkText": "View Website",
+    "repo": "vsantiago-ucsd/ESRP_Split-LAMP_Primer_Design_Tool"
   }
 ]
