@@ -2,7 +2,7 @@
 
 ## Build and preview Instruction
 
-- Node version: v26.13.1
+- Node Version: v26.13.1
 - Install dependencies: `npm install`
 - Build: `npm run build`
 - Preview the site: `npm run preview`
